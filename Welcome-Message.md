@@ -1,3 +1,4 @@
+![](https://raw.githubusercontent.com/Black-Axe/DigitalAssets/main/Wikiimages/welcomepage/WelcomeGif.gif)
 # Welcome!
 
 We're thrilled you took the time to check out our organization and hope that you will stay and build software with us!
