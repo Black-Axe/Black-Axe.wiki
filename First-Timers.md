@@ -22,7 +22,7 @@ We've created a list of resources to use to expand your programming skills
 * https://github.com/Black-Axe/BlackAxeForge
 
 ## Starting out
-To get started with your first ever contribution to Black Axe we created a [first timers repository](https://github.com/Black-Axe/CommunityRepo) to start with the Github workflow.
+To get started with your first ever contribution to Black Axe we created a [first timers repository](https://github.com/Black-Axe/CommunityFirstTimers) to start with the Github workflow.
 
 What you will do in this is mimic what a realistic [Github flow](https://docs.github.com/en/get-started/quickstart/github-flow) would look like.
 This includes the following:
@@ -42,7 +42,7 @@ This includes the following:
 **Step 1**
 ### Our first issue!
 Uh-oh! Looks like we have an issue! What may that be? Well it looks like our special repository is missing your precious work!
-Hmm, how can we raise this issue? [Click here](https://github.com/Black-Axe/CommunityRepo/issues/new?assignees=&labels=myfirstissue&template=issue.yml&title=%5BFirst+Issue%5D+%3Cgithub+username%3E) and fill out the form and submit the new issue!
+Hmm, how can we raise this issue? [Click here](https://github.com/Black-Axe/CommunityFirstTimers/issues/new?assignees=&labels=myfirstissue&template=issue.yml&title=%5BFirst+Issue%5D+%3Cgithub+username%3E) and fill out the form and submit the new issue!
 
 **Step 2**
 ### Cloning 
@@ -74,7 +74,7 @@ To learn more about Github [pushes](https://github.com/git-guides/git-push). Her
 ***Step 7***
 ### Creating our pull request
 Follow this [guide](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request) as it highlights the best way to create a pull request. We included a template inside the pull request to make it even easier for you!
-If you did everything up to now, you can also just click [here](https://github.com/Black-Axe/CommunityRepo/compare) and compare your branch.
+If you did everything up to now, you can also just click [here](https://github.com/Black-Axe/CommunityFirstTimers/compare) and compare your branch.
 
 ***Step 8***
 ### Wait for the branch to be merged
