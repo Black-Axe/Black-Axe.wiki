@@ -89,7 +89,7 @@ You can copy this badge and display it on your profile if you want!\
 [Link to badge](https://github.com/Black-Axe/Black-Axe/wiki/BadgeCode)\
 Welcome to the club! 😎😎😎😎
 
-
+![](https://raw.githubusercontent.com/Black-Axe/DigitalAssets/main/Wikiimages/firsttimer/Open%20Source%20Contributor.gif)
 
 
 
