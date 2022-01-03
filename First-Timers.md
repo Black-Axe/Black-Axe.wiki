@@ -87,7 +87,7 @@ If you did everything up to now, you can also just click [here](https://github.c
 
 You can copy this badge and display it on your profile if you want!\
 [Link to badge](https://github.com/Black-Axe/Black-Axe/wiki/BadgeCode)\
-Welcome to the club!
+Welcome to the club! 😎😎😎😎
 
 
 
