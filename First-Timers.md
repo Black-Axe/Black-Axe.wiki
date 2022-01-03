@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/Black-Axe/.github/main/images/OSS.png)
+![](https://raw.githubusercontent.com/Black-Axe/DigitalAssets/main/Wikiimages/firsttimer/firsttimers.gif)
 
 # Welcome!!!!
 
